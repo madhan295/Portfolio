@@ -23,7 +23,7 @@ const certifications = [
     'Java Concepts',
 ];
 
-const exploring = ['3D CAD Design', 'Mechatronics', 'Robotics'];
+const exploring = ['3D CAD Design', 'AI Space', 'Backend Development'];
 
 const About = () => {
     return (
@@ -106,7 +106,7 @@ const About = () => {
                         <p>
                             As a UI/UX Designer and Front-End Developer, I enjoy working across both
                             design and development to create seamless products. Currently, I&apos;m
-                            deepening into 3D CAD design and mechatronics as I explore robotics —
+                            deepening into 3D CAD design, the AI space, and backend development —
                             documenting that build process alongside my design and development work.
                         </p>
                     </motion.div>
