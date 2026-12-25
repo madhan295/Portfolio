@@ -1,7 +1,7 @@
 import React from 'react';
 import '@fontsource/inter';
 import './TitanStorage.css';
-import { motion, useScroll, useTransform } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { ArrowDown } from 'lucide-react';
 
 // Assets
@@ -28,72 +28,52 @@ const FadeIn = ({ children, delay = 0, y = 20, className = "" }) => (
 );
 
 export default function TitanStorage() {
-    const { scrollYProgress } = useScroll();
-    const scale = useTransform(scrollYProgress, [0, 1], [1, 1.05]);
-    const textParallax = useTransform(scrollYProgress, [0, 0.5], [0, 200]); // Text moves down slowly on scroll
-    const laptopParallax = useTransform(scrollYProgress, [0, 0.5], [0, -80]); // Laptop moves up slightly on scroll
-    const opacity = useTransform(scrollYProgress, [0, 0.2], [1, 0]);
-
     return (
         <div className="bg-[#F8FFFD] min-h-screen text-gray-900 font-sans selection:bg-[#B4F7E1]/30 selection:text-black overflow-x-hidden">
 
             {/* Hero Section */}
-            <section className="relative min-h-screen flex flex-col justify-center items-center px-4 overflow-hidden bg-[#F8FFFD] text-gray-900 pt-20 pb-20 md:pt-12 md:pb-0">
+            <section className="relative min-h-screen flex flex-col justify-center items-center px-4 overflow-hidden bg-[#F8FFFD] text-gray-900 pt-20 pb-20 md:pt-12 md:pb-12">
 
-                {/* 1. Background Image Layer - Subtle Fade In */}
-                <motion.div
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: 1 }}
-                    transition={{ duration: 1.0, ease: "easeOut" }}
-                    className="absolute inset-0 z-0 bg-gradient-to-b from-[#B4F7E1]/10 to-[#F8FFFD]/90"
-                >
-                    <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-gray-200/20 via-[#FFFFFF] to-[#FFFFFF] opacity-70" />
-                </motion.div>
+                {/* Background Effects */}
+                <div className="absolute inset-0 z-0">
+                    <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-[#B4F7E1]/40 rounded-full blur-[120px] pointer-events-none" />
+                    <div className="absolute bottom-0 right-1/4 w-[500px] h-[500px] bg-[#B4F7E1]/20 rounded-full blur-[120px] pointer-events-none" />
+                </div>
 
-                {/* 2. Text Layer - Slight Parallax & Fade */}
-                <motion.div
-                    style={{ y: textParallax }}
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-                    className="relative z-10 text-center max-w-5xl mx-auto mb-[-8%] md:mb-[-6%] pt-12 md:pt-0"
-                >
-                    <div className="mb-8">
-                        <span className="inline-block px-4 py-1.5 text-xs tracking-[0.2em] uppercase border border-[#B4F7E1]/30 rounded-full bg-[#B4F7E1]/10 text-gray-600 font-bold backdrop-blur-md">
+                <div className="z-10 text-center max-w-5xl mx-auto mb-4 md:mb-2 pt-12 md:pt-0">
+                    <FadeIn delay={0.2}>
+                        <span className="inline-block px-4 py-1.5 mb-6 text-xs tracking-[0.2em] uppercase border border-[#B4F7E1]/30 rounded-full bg-[#B4F7E1]/10 text-gray-600 font-bold backdrop-blur-sm">
                             Storage Solutions & Logistics
                         </span>
+                    </FadeIn>
+
+                    <FadeIn delay={0.4}>
+                        <h1 className="text-5xl md:text-9xl font-bold tracking-tighter leading-none" style={{ fontFamily: 'Satoshi, sans-serif' }}>
+                            <span className="block text-transparent bg-clip-text bg-gradient-to-b from-gray-900 to-gray-500">TITAN</span>
+                        </h1>
+                    </FadeIn>
+                </div>
+
+                {/* Hero Laptop Image */}
+                <FadeIn delay={0.8} className="relative z-20 w-full max-w-[54rem] mx-auto px-4">
+                    <div className="relative group">
+                        <div className="absolute -inset-1 bg-gradient-to-b from-orange-500/20 to-transparent blur-2xl opacity-50 group-hover:opacity-75 transition-opacity duration-1000" />
+                        <img
+                            src={HeroLaptop}
+                            alt="Titan Storage Dashboard Interface"
+                            className="relative w-full h-auto drop-shadow-2xl transform transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+                        />
                     </div>
-
-                    <h1 className="text-6xl md:text-9xl font-bold mb-8 tracking-tighter leading-none relative" style={{ fontFamily: 'Satoshi, sans-serif' }}>
-                        <span className="relative z-10 bg-gradient-to-b from-gray-900 to-gray-500 bg-clip-text text-transparent">TITAN</span>
-                        {/* Text Glow Effect */}
-                        <div className="absolute inset-0 blur-[100px] bg-[#B4F7E1]/20 -z-10 rounded-full pointer-events-none" />
-                    </h1>
-                </motion.div>
-
-                {/* 3. Laptop Image Layer - Slight Parallax & Fade */}
-                <motion.div
-                    style={{ y: laptopParallax }}
-                    initial={{ opacity: 0, y: 40 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
-                    className="relative z-20 w-full max-w-[90rem] mx-auto -translate-y-8 md:-translate-y-12"
-                >
-                    <img
-                        src={HeroLaptop}
-                        alt="Titan Storage Dashboard Interface"
-                        className="w-full h-auto drop-shadow-2xl"
-                    />
-                </motion.div>
+                </FadeIn>
 
                 <motion.div
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     transition={{ delay: 1.0, duration: 0.6 }}
-                    className="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-gray-900/60 z-30"
+                    className="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/30 z-30 mix-blend-difference"
                 >
-                    <span className="text-xs uppercase tracking-widest font-semibold text-gray-900/80">Scroll to Explore</span>
-                    <ArrowDown className="animate-bounce text-gray-900" size={16} />
+                    <span className="text-xs uppercase tracking-widest font-semibold text-white/80">Scroll to Explore</span>
+                    <ArrowDown className="animate-bounce text-white" size={16} />
                 </motion.div>
             </section>
 

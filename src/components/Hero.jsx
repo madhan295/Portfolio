@@ -95,7 +95,7 @@ const Hero = () => {
                     <div className="absolute -top-3 left-1/2 -translate-x-1/2 w-12 h-5 bg-white/60 backdrop-blur-sm shadow-sm rotate-3"></div>
                     
                     <div className="font-ui text-[14px] text-gray-700 leading-snug text-center mt-1">
-                        <p>I'm Madhan, a Designer & Full-Stack Developer building end-to-end experiences.</p>
+                        <p>I'm Madhan, a Designer & Front-End Developer crafting responsive web experiences.</p>
                     </div>
                 </motion.div>
             </div>
