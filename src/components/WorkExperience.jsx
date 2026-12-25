@@ -4,7 +4,7 @@ import { experiences } from '../data/experience';
 
 const WorkExperience = () => {
     return (
-        <section id="about" className="py-24 px-4 max-w-7xl mx-auto">
+        <section id="experience" className="py-24 px-4 max-w-7xl mx-auto">
             <div className="space-y-4 mb-16">
                 <motion.h2
                     initial={{ opacity: 0, y: 20 }}

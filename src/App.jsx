@@ -7,6 +7,7 @@ import Hero from './components/Hero';
 
 // Lazy Load Components
 const ProjectsGrid = lazy(() => import('./components/ProjectsGrid'));
+const About = lazy(() => import('./components/About'));
 const Contact = lazy(() => import('./components/Contact'));
 const WorkExperience = lazy(() => import('./components/WorkExperience'));
 const HatHaven = lazy(() => import('./components/pages/HatHaven'));
@@ -33,6 +34,7 @@ function App() {
               <div className="pt-24 px-6 md:px-12 max-w-7xl mx-auto w-full">
                 <Suspense fallback={<div className="min-h-screen" />}>
                   <ProjectsGrid />
+                  <About />
                   <WorkExperience />
                   <Contact />
                 </Suspense>
