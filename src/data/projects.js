@@ -4,14 +4,14 @@ import titanStorageHero400 from "../assets/images/general/Tital Storage hero-400
 import titanStorageHero600 from "../assets/images/general/Tital Storage hero-600.webp";
 import titanStorageHero800 from "../assets/images/general/Tital Storage hero-800.webp";
 import titanStorageHero1200 from "../assets/images/general/Tital Storage hero-1200.webp";
-import titanStoragePresentation from '../assets/images/general/Tital-Storage-Presentation.png';
+import titanStoragePresentation from '../assets/images/general/Tital-Storage-Presentation.webp';
 
 // Stract Imports
 import stractHero400 from '../assets/images/general/Stract Hero-400.webp';
 import stractHero600 from '../assets/images/general/Stract Hero-600.webp';
 import stractHero800 from '../assets/images/general/Stract Hero-800.webp';
 import stractHero1200 from '../assets/images/general/Stract Hero-1200.webp';
-import stractPresentation from '../assets/images/general/Stract Presentation.png';
+import stractPresentation from '../assets/images/general/Stract Presentation.webp';
 
 // Butcher Box Imports
 import butcherBoxHero400 from '../assets/images/general/butcherbox-projectcard-400.webp';
@@ -25,22 +25,22 @@ import hathaveHero400 from '../assets/images/general/hathaven-projectcard-400.we
 import hathaveHero600 from '../assets/images/general/hathaven-projectcard-600.webp';
 import hathaveHero800 from '../assets/images/general/hathaven-projectcard-800.webp';
 import hathaveHero1200 from '../assets/images/general/hathaven-projectcard-1200.webp';
-import hathavePresentation from '../assets/images/general/hathave presentation.jpg';
+import hathavePresentation from '../assets/images/general/hathave presentation.webp';
 
 // Social Media Posts Imports
-import constructionPost from '../assets/images/social-media-posts/Construction.png';
-import institutePost from '../assets/images/social-media-posts/Institute.png';
-import pizzaPost from '../assets/images/social-media-posts/Pizza.png';
-import realEstatePost from '../assets/images/social-media-posts/Real Estate.png';
-import travelPost from '../assets/images/social-media-posts/Travel Company.png';
-import lemonSodaPost from '../assets/images/social-media-posts/Lemon Soda.png';
+import constructionPost from '../assets/images/social-media-posts/Construction.webp';
+import institutePost from '../assets/images/social-media-posts/Institute.webp';
+import pizzaPost from '../assets/images/social-media-posts/Pizza.webp';
+import realEstatePost from '../assets/images/social-media-posts/Real Estate.webp';
+import travelPost from '../assets/images/social-media-posts/Travel Company.webp';
+import lemonSodaPost from '../assets/images/social-media-posts/Lemon Soda.webp';
 
 // Product Poster Imports
-import beautyCreamPoster from '../assets/images/product-poster/Beauty Cream.png';
-import jewelPoster from '../assets/images/product-poster/Jewel.png';
-import oatsPoster from '../assets/images/product-poster/Oats Design.png';
-import shoePoster from '../assets/images/product-poster/Shoe.png';
-import watchPoster from '../assets/images/product-poster/Watch.png';
+import beautyCreamPoster from '../assets/images/product-poster/Beauty Cream.webp';
+import jewelPoster from '../assets/images/product-poster/Jewel.webp';
+import oatsPoster from '../assets/images/product-poster/Oats Design.webp';
+import shoePoster from '../assets/images/product-poster/Shoe.webp';
+import watchPoster from '../assets/images/product-poster/Watch.webp';
 
 export const projects = [
     {

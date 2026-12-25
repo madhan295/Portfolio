@@ -4,16 +4,16 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowDown, Utensils } from 'lucide-react';
 
 // Import Assets
-import HeroLaptop from '../../assets/images/butcherbox-slides/hero laptop.png';
-import Mockup1 from '../../assets/images/butcherbox-slides/mockup 1.svg';
-import Mockup2 from '../../assets/images/butcherbox-slides/mockup 2.png';
-import Mockup3 from '../../assets/images/butcherbox-slides/mockup 3.jpg';
-import Mockup4 from '../../assets/images/butcherbox-slides/mockup 4.jpg';
-import LandingPage from '../../assets/images/butcherbox-slides/Landing Page HighFi.png';
-import ProductPage from '../../assets/images/butcherbox-slides/Product Page High Fi.png';
-import SearchPage from '../../assets/images/butcherbox-slides/Search Page High Fi.png';
-import CartPage from '../../assets/images/butcherbox-slides/Cart Page High Fi.png';
-import CheckoutPage from '../../assets/images/butcherbox-slides/Checkout Page High Fi.png';
+import HeroLaptop from '../../assets/images/butcherbox-slides/hero laptop.webp';
+import Mockup1 from '../../assets/images/butcherbox-slides/mockup 1.webp';
+import Mockup2 from '../../assets/images/butcherbox-slides/mockup 2.webp';
+import Mockup3 from '../../assets/images/butcherbox-slides/mockup 3.webp';
+import Mockup4 from '../../assets/images/butcherbox-slides/mockup 4.webp';
+import LandingPage from '../../assets/images/butcherbox-slides/Landing Page HighFi.webp';
+import ProductPage from '../../assets/images/butcherbox-slides/Product Page High Fi.webp';
+import SearchPage from '../../assets/images/butcherbox-slides/Search Page High Fi.webp';
+import CartPage from '../../assets/images/butcherbox-slides/Cart Page High Fi.webp';
+import CheckoutPage from '../../assets/images/butcherbox-slides/Checkout Page High Fi.webp';
 
 const FadeIn = ({ children, delay = 0, y = 20, className = "" }) => (
     <motion.div

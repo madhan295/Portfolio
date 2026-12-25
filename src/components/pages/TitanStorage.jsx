@@ -11,9 +11,9 @@ import SecondMockup from '../../assets/images/titan-storage-slide/second mockup2
 import JoelAvatar from '../../assets/images/generated/joel_k_avatar_1769328668647.webp';
 import AboutUsImage from '../../assets/images/titan-storage-slide/About us.webp';
 import ServicesImage from '../../assets/images/titan-storage-slide/Services.webp';
-import ThirdMockup from '../../assets/images/titan-storage-slide/third mockup image.svg';
+import ThirdMockup from '../../assets/images/titan-storage-slide/third mockup image.webp';
 import FourthMockup from '../../assets/images/titan-storage-slide/fourth mockup.webp';
-import FifthMockup from '../../assets/images/titan-storage-slide/fifth mockup image.svg';
+import FifthMockup from '../../assets/images/titan-storage-slide/fifth mockup image.webp';
 
 const FadeIn = ({ children, delay = 0, y = 20, className = "" }) => (
     <motion.div
